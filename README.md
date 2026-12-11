@@ -163,10 +163,6 @@ Planned services:
 
 Each microservice will own its data and business responsibilities.
 
-## 📖 Documentation
-
-- 🇺🇸 [English Documentation](./EN/README.md)
-- 🇧🇷 [Documentação em Português](./PT-BR/README.md)
 
 ## 🎓 Learning Approach
 
