@@ -28,40 +28,19 @@
 <hr />
 
 </div>
---------------------------------------------------------------------------------------------------------------------------------------------------
 
-# .NET Microservices Roadmap — PT-BR
 
-Uma jornada prática dos fundamentos de microsserviços até a construção de sistemas distribuídos com .NET.
+# Módulo 01 — Fundamentos de Microservices
 
-## Conteúdo
-Este pacote contém oito módulos em português do Brasil, com aulas em Markdown, exemplos de código, atividades e checklists.
+## Aulas
 
-- [Módulo 01 — Fundamentos de Microservices](./Modulo-01-Fundamentos/README.md)
-- [Módulo 02 — Construindo Microservices com .NET](./Modulo-02-Microservices-com-DotNet/README.md)
-- [Módulo 03 — Database per Service](./Modulo-03-Database-per-Service/README.md)
-- [Módulo 04 — Comunicação entre serviços](./Modulo-04-Comunicacao-entre-Servicos/README.md)
-- [Módulo 05 — API Gateway e Segurança](./Modulo-05-API-Gateway-e-Seguranca/README.md)
-- [Módulo 06 — Resiliência e Sistemas Distribuídos](./Modulo-06-Resiliencia/README.md)
-- [Módulo 07 — Docker, Observabilidade e CI/CD](./Modulo-07-Docker-Observabilidade-CICD/README.md)
-- [Módulo 08 — Projeto Final: E-Commerce Microservices Platform](./Modulo-08-Projeto-Final/README.md)
+- [Aula 01 O que sao Microservices](./Aula-01-O-que-sao-Microservices.md)
+- [Aula 02 Principios e Tradeoffs](./Aula-02-Principios-e-Tradeoffs.md)
+- [Aula 03 Monolito Monolito Modular e Microservices](./Aula-03-Monolito-Monolito-Modular-e-Microservices.md)
 
-## Stack de referência
-- C# / .NET 10 LTS
-- ASP.NET Core Web API
-- Entity Framework Core e SQL Server
-- RabbitMQ
-- YARP
-- Docker e Docker Compose
-- OpenTelemetry
-- xUnit e GitHub Actions
+## Como estudar
 
-> Confira a compatibilidade entre SDK, runtime e pacotes NuGet antes de executar os exemplos. Os trechos são didáticos e podem exigir ajustes para a versão exata das dependências.
-
-## Referências oficiais
-- [Microsoft — .NET Architecture](https://learn.microsoft.com/en-us/dotnet/architecture/)
-- [Microsoft — Microservices with .NET](https://dotnet.microsoft.com/en-us/apps/aspnet/microservices)
-- [Microsoft Learn — Build your first microservice with .NET](https://learn.microsoft.com/en-us/training/modules/dotnet-microservices/)
+Leia as aulas na ordem, execute os exercícios e marque os itens de checklist. Registre dúvidas e decisões técnicas no seu repositório.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 <div>
@@ -92,5 +71,5 @@ Este pacote contém oito módulos em português do Brasil, com aulas em Markdown
 <hr />
 
 </div>
---------------------------------------------------------------------------------------------------------------------------------------------------
+
 
